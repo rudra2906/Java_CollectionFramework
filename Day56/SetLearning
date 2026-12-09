@@ -1,0 +1,54 @@
+
+/*	
+ * what is Set -> it is a class in the collection framework that stores the unique elements and there insertion order is not preserved
+ * 
+ * why do we use the set framework as we can store the element in array list also
+ * We can do it by the array list with some condition but the time complexity will O(n). but the time complexity of set to store unique
+ * elements is O(1) constant time
+ * 
+ * what is hashSet -> It is a container that stores the unique elements whos insertion order is not preserved. the default capactiy of
+ * hashset is 16 it is increased when the size is grater than loadFactor with 2x size. internally it uses the map where key will be used
+ * to store the unique elements and value will be dummy value that is by default private static final
+ * 
+ * what is hashCode?
+ * hashCode is the unique integer number that is give by JVM 
+ * some times hash collision happens because hashcode uses integer and it is at specific range 
+ * 
+ * the internal working of hashset set.add
+ * when we do set.add -> it will internally calls the map.put(key, value) -> where key value is passed and value will be the PRESENT dummy
+ * object 
+ * 1. the null value will be check -> if null is there then it will check that at index 0 null is there or not 
+ * 2. if not null value -> it will generate the hashcode of that object
+ * 3. after java 8-> it will generate the spread hash to avoid collision hash^(hash>>>capacity-1)
+ * 4. It will calculate the index/bucket value by using the bitwise & operator 
+ * after getting the index value there will be the two cases
+ * 1. is bucket empty -> then it will directly store the elements into the node
+ * 2. bucket is not empty -> it will use .equals method to check whether two objects are meaningfull equals if yes it will not add
+ * 3. if not then it will add into the next node 
+ * 
+ * there is a contract of hashCode with equals
+ * 1. when two object is equal then their hashCode will be equals
+ * 2. when two hash Code is same then object may be equals or not - due to hash Collision 
+ * 
+ * what is threashold -> it is value which is compared when it hits then the new 2x size array is created it is calculate with capactiy*loadfactor
+ * 
+ * what is resizing -> when the threashold is hit then new size is calculate with 2*initialcapacity 
+ * what is rehashing -> it is the process when size is grater than the threashold then the new array is created with size 2X then new hash is calculate as capacity is changed 
+ * and elements will now stored at new index
+ * 
+ * what is treefication -> it is the process of converting the linked list into the balanced tree when node of particular index reaches to more than 8 elements and capactiy is 64
+ * or more 
+ * what is detreefication -> it is the process of converting back to linked list from balanced tree when node of particular index reaches to less than 6 it is done when rehasing of set is done 
+ * 
+ * when we only override the hashcode but not override the equals then it will store duplicate in the 
+ * same particular index/bucket 
+ * 
+ * when we only override equals then it will store the duplicate elemets across bucket
+ * 
+ * what is treefication -> It is the process of converting the node into the RedBlack tree or balanced tree. 
+ * there are two condition to be followed
+ * when Node is grater than 8 and the capacity should be 64 or more than that
+ * 
+ * what is untreefication -> it is the process of converting back balanced tree node to linked list it is done when list is less than
+ * 6 and when the rehashing is happened
+ */

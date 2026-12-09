@@ -1,0 +1,21 @@
+collection -> collection is the combination of multiple similar objects 
+
+framework --> some feature are defined already to increase the productivity
+
+collection framework --> it is the combination of multiple similar objects that
+can be processed there are predefined method and functinality to do that
+
+herirchy of collection framework is:
+
+Collection Interface -> {for ordered and duplicates are allowed}List and  Set{for unordered and unique}  | map 
+
+Drawback of array --> it is static means when the object is created of size then 
+it can not be dynamically increased
+
+ArrayList --> ArrayList is the container that stores the similar type of multiple objects. It stores in contangious memory allocation. It comes with the intital 
+capacity of 10 and can increase dynamically by 50% when the capacity is full
+how memory is allocated -> base address + ( size * index )
+
+
+what is contagious memory location --> In ram the data will be stored one and another of that capacity 
+

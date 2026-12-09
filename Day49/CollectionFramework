@@ -1,0 +1,34 @@
+what is collection
+collection is the combination of multiple object that is being processed
+
+framework --> it is a set of rule or predefined thing to make process easy 
+
+collection framework --> collection is storing the combination of multiple object and that can be processed
+
+Drawback of array 
+array is static in nature like if i have defined the size 100 then it is of that size next time if i want to increase 
+then i need to create a new array 
+
+to overcome there is collection frame work in java which has Collection class--> for Orderd and duplicate(List clas) , for Unordered and 
+unique(set class) and there is Key value pair also we can store in map
+
+What is ArrayList 
+it is a container which store same type of multiple object it is like the array but array is static in nature Array list 
+is dynamic also that store the data contigiou and we can access data with index index start from 0
+
+the initial size of array is 10 and if exceeds then it will grow by 50% 
+
+Array List is best suitable for random access (accessing element by index) the time complexity is O(1)
+Array list is not suitable for adding and removing element in between or at the end or begnning when operation is near capacity number
+tc is --> O(n)
+
+ * linked list -> It is the class in collection framework. which contains the node that 
+ * are link between each other node stores the data and next node address
+ * in java there is doubly linked list which stores the data and address of next node and previous node
+ *  	
+ *  time complexity -> time complexity of linked list 
+ *  when random access is done the time complexity is -> O(n)
+ *  and when we try to add/remove element in between then --> O(1) to add/remove but O(n) --> to reach there 
+ *   
+
+ 

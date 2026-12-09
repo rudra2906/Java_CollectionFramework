@@ -1,0 +1,23 @@
+Linked list learning 
+linked list is a type of container which does not store data in contagious memory loaction. It store data in the 
+node. Node that contains data, next node address. Java has doubly linked list that has previous node address, data, next node address
+
+the time complexity of random access is O(n) as it does not store data in the contagious memory location it traverse from
+start 
+
+the time complixity of adding and removing an element in middle is O(1)+ O(n) as it is not stored in the contagious 
+memory location so first it need to traverse from start then the element will be added or removed
+
+ArrayList vs LinkedList
+ArrayList 																	
+ArrayList store data in contangious memeory location.  
+ArrayList is suitable for random access element because tc-> O(1) as it store data in contagious memeory location 
+ArrayList is not suitable for add and removing element in between -> O(n) as it shift data to left after removing
+and it shift data to right after adding element
+
+LinkedList
+Linked List store data in the node. Node that has Previous node address, data, Next Node data
+It is not suitable for random access element because tc-> O(n) as data is stored in the node not in contagious memeory so to access
+element by index it traverse from the start
+The time complexity for adding and removing an element in middle is O(1)+ O(n) -> O(1) to add and remove and O(n)
+to reach that element

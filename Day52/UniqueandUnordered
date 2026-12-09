@@ -1,0 +1,12 @@
+Set -> set is a container that store unique data and duplicates are not allowed also their 
+insertion order is not preserved
+
+hashcode is a unique Integer which is generated to a object
+
+in set we have hasSet hasMap linkedHashSet 
+
+there are some rule of set 
+1. If both object are equal then their hashCode is same
+2. If the hash code of object is same then object can be equal or not
+
+and if they are same then it is called then hascode collision

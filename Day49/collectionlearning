@@ -1,0 +1,36 @@
+collection learning
+Collection --> collection is the container that store the same type of multiple objects
+
+collection is divide into 
+1. Ordered and duplicate --> List --> ArrayList and LinkedList --> it stores the data which is ordered and duplicate are allowed we can use the indexing to access 
+2. unordered and unique --> set --> which store the data which are unordered and unique means we cannot access it with the indexing
+3. key value pair --> Map has key value pair
+
+the hirerchy of collection is Collection --> List --> ArrayList and Linked List 
+
+ArrayList -> it is a container that store the same type of mulitple data it is similar like array but array list dynamic in nature the default capacity of array list
+			is 10 and it is increase dynamically when needed by 50% also we can give the size of array list as it is overloaded. it store data in contigious. data can be
+			accessed by using the indexing 
+			
+			Array list is best suitable for random access based on index the time complexity for that is constant time O(n)
+			Array list is not best for add/removing element from middle the tc for that is O(n) because when add is done then elements shift one index to right
+			and when remove is done then index shift to one index left, sometime it take O(n) to add and remove at the last because if capaity is full then it will 
+			find new contigious space in ram then create new array list of 50% more size then all elements will be stored   
+			
+			
+			
+time complexity --> it is time used to complete the task. it is calculate based on the how much iteration is required to complete the task  
+
+difference between ArrayList and LinkedList
+Array List 
+
+it is best suitable for random access because in array data is stored contigious tc will be O(1) constant time
+it is not suitable for add and removing element in between because for adding it shit one index to right and
+for removing it shift to left one indexing
+
+where as 
+
+LinkedList 
+we can add data in constant time but to reach there it traverse from start so tc will be O(1) + O(n)
+
+
